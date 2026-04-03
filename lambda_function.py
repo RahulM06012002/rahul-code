@@ -146,5 +146,5 @@ def stock_csv():
 
 
 def lambda_handler(event, context):
-    result = stock_csv()
+    # result = stock_csv()
     return result
